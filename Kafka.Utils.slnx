@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Kafka.Utils.Application/Kafka.Utils.Application.csproj" />
+  <Project Path="Kafka.Utils.Domain/Kafka.Utils.Domain.csproj" />
+</Solution>

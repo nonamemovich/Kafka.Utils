@@ -1,0 +1,80 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Logs
+*.log
+
+# Test Results
+TestResults/
+
+# Publish
+publish/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Rider caches
+*.sln.iml
+
+# Local settings
+appsettings.Development.json
+appsettings.Local.json
+
+# Secrets
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Generated files
+*.cache
+*.tmp
+*.temp
+
+# Entity Framework
+*.dbmdl
+
+# Azure
+PublishProfiles/
+
+# JetBrains Rider
+.idea/
+
+# NCrunch
+*.ncrunch*
+.*crunch*.local.xml
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# IIS Express
+*.vsconfig
